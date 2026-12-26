@@ -1,0 +1,30 @@
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: system-ui, sans-serif;
+  background: light-dark(#faf8f5, #171513);
+  color: light-dark(#1f1b18, #f3eee8);
+}
+
+main {
+  padding: 1.5rem;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 10vw, 5rem);
+  letter-spacing: -0.03em;
+}
+
+p {
+  margin: 0.75rem 0 0;
+  font-size: 1.125rem;
+  opacity: 0.75;
+}
