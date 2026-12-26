@@ -8,7 +8,7 @@
     <meta property="og:title" content="Opamdrum | Consultancy for startups">
     <meta property="og:description" content="A product manager, a developer and a leads specialist who work on your startup's problem together. Coming soon.">
     <meta property="og:type" content="website">
-    <meta name="theme-color" content="#1d3bd1">
+    <meta name="theme-color" content="#1b2fc4">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="preload" href="/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
@@ -16,44 +16,29 @@
     <script src="/main.js" defer></script>
   </head>
   <body>
-    <header>
-      <span class="name">Opamdrum</span>
-      <span>Coming soon</span>
-    </header>
-
     <main>
-      <div class="intro">
-        <h1>Bring us the problem your startup is stuck&nbsp;on.</h1>
-        <p>Opamdrum is a consultancy for startups. A product manager, a developer and a leads specialist work on it together, until it’s solved.</p>
+      <div class="copy">
+        <p class="name">Opamdrum</p>
+        <div class="intro">
+          <h1>Bring us the problem your startup is stuck&nbsp;on.</h1>
+          <p>Opamdrum is a consultancy for startups. A product manager, a developer and a leads specialist work on it together, until it’s solved.</p>
+        </div>
+        <div class="foot">
+          <p class="soon">Coming soon</p>
+          <p class="caption" aria-live="polite">Tap the drum to meet the team.</p>
+          <div class="controls" hidden>
+            <button class="play" type="button">Play the beat</button>
+            <button class="motion" type="button">Pause motion</button>
+          </div>
+        </div>
       </div>
 
-      <section class="kit" aria-label="Meet the team as a drum machine">
-        <div class="track" data-track="product">
-          <div class="role">
-            <h2>Product</h2>
-            <p>Works out what to fix first, and why.</p>
-          </div>
-          <div class="pads"></div>
-        </div>
-        <div class="track" data-track="development">
-          <div class="role">
-            <h2>Development</h2>
-            <p>Builds it, ships it, keeps it running.</p>
-          </div>
-          <div class="pads"></div>
-        </div>
-        <div class="track" data-track="leads">
-          <div class="role">
-            <h2>Leads</h2>
-            <p>Turns interest into conversations.</p>
-          </div>
-          <div class="pads"></div>
-        </div>
-        <div class="controls" hidden>
-          <button class="play" type="button">Play the beat</button>
-          <p>Tap the drums to change it.</p>
-        </div>
-      </section>
+      <div class="drum">
+        <canvas aria-hidden="true"></canvas>
+        <button class="role" type="button" data-track="product" data-line="Product works out what to fix first, and why.">Product</button>
+        <button class="role" type="button" data-track="development" data-line="Development builds it, ships it, keeps it running.">Development</button>
+        <button class="role" type="button" data-track="leads" data-line="Leads turns interest into conversations.">Leads</button>
+      </div>
     </main>
   </body>
 </html>
