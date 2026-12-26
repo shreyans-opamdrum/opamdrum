@@ -3,14 +3,57 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Opamdrum</title>
-    <meta name="description" content="Opamdrum. Coming soon.">
+    <title>Opamdrum | Consultancy for startups</title>
+    <meta name="description" content="A product manager, a developer and a leads specialist who work on your startup's problem together. Coming soon.">
+    <meta property="og:title" content="Opamdrum | Consultancy for startups">
+    <meta property="og:description" content="A product manager, a developer and a leads specialist who work on your startup's problem together. Coming soon.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#f5b921">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/style.css">
+    <script src="/main.js" defer></script>
   </head>
   <body>
+    <header>
+      <span class="name">Opamdrum</span>
+      <span>Coming soon</span>
+    </header>
+
     <main>
-      <h1>Opamdrum</h1>
-      <p>Coming soon.</p>
+      <div class="intro">
+        <h1>Bring us the problem your startup is stuck&nbsp;on.</h1>
+        <p>Opamdrum is a consultancy for startups. A product manager, a developer and a leads specialist work on it together, until it’s solved.</p>
+      </div>
+
+      <section class="kit" aria-label="Meet the team as a drum machine">
+        <div class="track" data-track="product">
+          <div class="role">
+            <h2>Product</h2>
+            <p>Works out what to fix first, and why.</p>
+          </div>
+          <div class="pads"></div>
+        </div>
+        <div class="track" data-track="development">
+          <div class="role">
+            <h2>Development</h2>
+            <p>Builds it, ships it, keeps it running.</p>
+          </div>
+          <div class="pads"></div>
+        </div>
+        <div class="track" data-track="leads">
+          <div class="role">
+            <h2>Leads</h2>
+            <p>Turns interest into conversations.</p>
+          </div>
+          <div class="pads"></div>
+        </div>
+        <div class="controls" hidden>
+          <button class="play" type="button">Play the beat</button>
+          <p>Tap the drums to change it.</p>
+        </div>
+      </section>
     </main>
   </body>
 </html>
